@@ -23,7 +23,18 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 ---
 
 ## 💻 Program
+```
+class Rectangle:
+    def __init__(self, length, breadth):
+        self.__length = length
+        self.__breadth = breadth
+        print("Length:", self.__length)
+        print("Breadth:", self.__breadth)
 
+rect = Rectangle(10, 5)
+```
 ## Output
+<img width="524" height="312" alt="{F625EE8D-0B83-4D17-8973-4698BCEF3A03}" src="https://github.com/user-attachments/assets/8acc88d8-b47e-4c52-b12b-bb36e8cab959" />
 
 ## Result
+Successfully implemented Encapsulation in Python by defining a class Rectangle with private member variables __length and __breadth.
